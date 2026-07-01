@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "2f59a427fb650941",
+    "type": "split",
+    "children": [
+      {
+        "id": "82f0ec6cb09cb50b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86703247d3ee0da0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/papers/2020 - Regression-based machine-learning task prediction.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2020 - Regression-based machine-learning task prediction"
+            }
+          },
+          {
+            "id": "63f311866493e036",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/concepts/Laplacian Regularized Ridge Regression.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Laplacian Regularized Ridge Regression"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0613328595a93de6",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b36f30ab2ed1176",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "73f4401529383b3b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f2396d537a74f8b9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "176179e56eec02de",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4f49b463ef2b9180",
+    "type": "split",
+    "children": [
+      {
+        "id": "0227b8ab1de38c62",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "755e1b53ee5f23a5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/concepts/Alzheimer's Disease.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Alzheimer's Disease"
+            }
+          },
+          {
+            "id": "da70d438c482ea72",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/concepts/Alzheimer's Disease.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Alzheimer's Disease"
+            }
+          },
+          {
+            "id": "34cb7e7d6ecbe0d4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1376a8f1a3fc5e87",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "815c35644a6e753b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/concepts/Alzheimer's Disease.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Alzheimer's Disease"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "86703247d3ee0da0",
+  "lastOpenFiles": [
+    "wiki/papers/2009 - Augmenting Feature-driven fMRI Analyses.md",
+    "wiki/concepts/Laplacian Regularized Ridge Regression.md",
+    "wiki/concepts/ConnTask.md",
+    "wiki/concepts/DiFuMo.md",
+    "wiki/papers/2025 - Rest2Visual.md",
+    "wiki/datasets/Natural Scenes Dataset.md",
+    "wiki/concepts/V5-MT+ Area.md",
+    "raw/Augmenting Feature-driven fMRI Analyses: Semi-supervised Learning and Resting State Activity.md",
+    "wiki/concepts/Alzheimer's Disease.md",
+    "wiki/datasets/HCP.md",
+    "wiki/concepts/Dual Regression.md",
+    "wiki/concepts/RFBag.md",
+    "wiki/papers/2020 - Regression-based machine-learning task prediction.md",
+    "wiki/datasets/ADHD-200.md",
+    "wiki/concepts/ROI-Guided Masking.md",
+    "wiki/concepts/AAL3.md",
+    "wiki/concepts/NeuroBOLT.md",
+    "wiki/concepts/NeuroSTORM.md",
+    "wiki/concepts/fMRI Foundation Model.md",
+    "wiki/papers/2025 - Region-Aware Reconstruction Strategy.md",
+    "wiki/concepts/Wernicke's Area.md",
+    "wiki/datasets/ABCD Study.md",
+    "wiki/papers/2025 - Predicting task-related brain activity with fMRI Transformer.md",
+    "wiki/datasets/UK Biobank.md",
+    "wiki/concepts/Reconstruction-Contrastive Loss.md",
+    "wiki/concepts/fMRI Task Activation Prediction.md"
+  ]
+}
